@@ -95,10 +95,16 @@ window.PROJECTS = [
     "description": "A device to lock up my phone when I’m sleeping or when I should not be using it.",
     "origin": "personal",
     "institution": "",
-    "start": "",
+    "start": "2027-01",
     "end": "",
     "status": "ongoing",
-    "technologies": [],
+    "technologies": [
+      "Arduino",
+      "Iris Door",
+      "Servo Motor",
+      "LCD Display",
+      "and more"
+    ],
     "disciplines": [],
     "collaborators": [],
     "links": [],
