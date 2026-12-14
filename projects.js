@@ -34,5 +34,30 @@ window.PROJECTS = [
       "future": "For future improvement, I want to make the wheels rotate so it doesn't always go straight. Then I want to try to use a screen to display stuff like an A1- Brossard, for example. Also, I want to make it move on its own one day. Also, I want to make the LED activate automatically using a photoresistor.",
       "gallery": "192.168.4.1"
     }
+  },
+  {
+    "id": "organization-system-multi-machine",
+    "title": "Organization System/Multi-Machine",
+    "description": "A system, and a device to help me organize my stuff. The device also shows useful informations",
+    "origin": "personal",
+    "institution": "",
+    "start": "2027-01",
+    "end": "",
+    "status": "ongoing",
+    "technologies": [
+      "ESP32",
+      "Touchscreen",
+      "Arduino IDE",
+      "Wifi",
+      "Bluetooth",
+      "and more"
+    ],
+    "disciplines": [],
+    "collaborators": [],
+    "links": [],
+    "images": [],
+    "sections": {
+      "future": "I would like to make the device compatible with the inventions I already have like the miniature REM, and other future inventions I’ll build"
+    }
   }
 ];
