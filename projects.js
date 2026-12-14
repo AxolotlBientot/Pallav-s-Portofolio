@@ -88,5 +88,21 @@ window.PROJECTS = [
       "calculations": "to calculate the volume consumed, I will use V = t x Q. I will have to do some test to approximate the water flow. It’s not gonna be perfect because the flow is not steady, but it will give me a nice idea. Then, i will get a %, and since there’s 4 filling, i will have to take that into account",
       "future": "I would like to add a fingerprint system to make sure I’m the only one using it."
     }
+  },
+  {
+    "id": "phone-blocker",
+    "title": "Phone Blocker",
+    "description": "A device to lock up my phone when I’m sleeping or when I should not be using it.",
+    "origin": "personal",
+    "institution": "",
+    "start": "",
+    "end": "",
+    "status": "ongoing",
+    "technologies": [],
+    "disciplines": [],
+    "collaborators": [],
+    "links": [],
+    "images": [],
+    "sections": {}
   }
 ];
