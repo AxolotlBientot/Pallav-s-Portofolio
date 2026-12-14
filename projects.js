@@ -59,5 +59,28 @@ window.PROJECTS = [
     "sections": {
       "future": "I would like to make the device compatible with the inventions I already have like the miniature REM, and other future inventions I’ll build"
     }
+  },
+  {
+    "id": "automatic-water-bottle",
+    "title": "Automatic water Bottle",
+    "description": "A water bottle that can shoot water into my mouth, and display how much I drank",
+    "origin": "personal",
+    "institution": "",
+    "start": "2027-01",
+    "end": "",
+    "status": "ongoing",
+    "technologies": [
+      "Solenoid Valve",
+      "Arduino",
+      "LCD",
+      "and more"
+    ],
+    "disciplines": [],
+    "collaborators": [],
+    "links": [],
+    "images": [],
+    "sections": {
+      "future": "I would like to add a fingerprint system to make sure I’m the only one using it."
+    }
   }
 ];
