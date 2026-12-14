@@ -2,7 +2,7 @@ window.PROJECTS = [
   {
     "id": "miniature-rem",
     "title": "Miniature REM",
-    "description": "A small working replica of my city Montreal’s light rail system(REM) that’s controlled with wifi thanks to an ESP32, and has multiple announcements that are used on the REM directly on the website, and uses DC motors controlled by my phone thanks to motor drivers.",
+    "description": "A small working replica of my city Montreal’s light rail system(REM) that’s controlled with my phone.",
     "origin": "personal",
     "institution": "",
     "start": "2026-11",
