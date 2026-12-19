@@ -19,7 +19,8 @@ window.PROJECTS = [
     "collaborators": [],
     "links": [],
     "images": [
-      "assets/projects/miniature-rem/1vrxrs8.jpg"
+      "assets/projects/miniature-rem/1vrxrs8.jpg",
+      "assets/projects/miniature-rem/qrwxz1.jpg"
     ],
     "sections": {
       "overview": "This project is about building Montreal's light rail system, the REM, but a bit smaller and also with wheels that I can control with my phones. This miniature train can drive around and also do a lot of sounds that are actually on the real REM. It was mostly for fun and also to discover electronics like SD card sound, and also to learn how to use the ESP32 with the Wi-Fi system.",
