@@ -71,6 +71,8 @@ window.PROJECTS = [
       "requirements": "I needed to be pretty compact so I can bring it with me almost everywhere I want and I wanted to have the ESP 32 with the screen and I also need some sensors to be able to have some extra features",
       "concepts": "right now, I decided I want to put it inside a chocolate box(Ferrero Rocher) and put the micro controllers and the screen inside, but make the screen come in the outside and add some extra sensors. I want a joystick for some features. I also want to add an RFID device to make sure I’m the only one that can access it.",
       "research": "it’s an easy and straightforward a project to do. The main issue would be fitting everything inside the box and being able to cut openings for my components. The fact that the micro controller is inside the screen makes it easier and more compact and the screen is tactile so I don’t have to add some touch sensors or buttons.",
+      "calculations": "X",
+      "components": "ESP32-32E with s 2.8in LCD screen. 9V rechargeable battery, joystick, small LCD screen, physical buttons, Micro SD card, NFC reader, speaker, enclosure",
       "future": "I would like to make the device compatible with the inventions I already have like the miniature REM, and other future inventions I’ll build"
     }
   },
