@@ -73,8 +73,8 @@ window.PROJECTS = [
       "research": "it’s an easy and straightforward a project to do. The main issue would be fitting everything inside the box and being able to cut openings for my components. The fact that the micro controller is inside the screen makes it easier and more compact and the screen is tactile so I don’t have to add some touch sensors or buttons.",
       "calculations": "X",
       "components": "ESP32-32E with s 2.8in LCD screen. 9V rechargeable battery, joystick, small LCD screen, physical buttons, Micro SD card, NFC reader, speaker, enclosure, extra microcontroller, breadboard power source",
-      "development": "I started by testing the ESP 32 and the screen. At first, it didn’t properly work, but I realize I had to modify the arduino library that I used. After that, I tried to connect both microcontrollers using UART.",
-      "problems": "the ESP32 didn’t have enough pins for every component to work properly. Therefore, I had to find a solution. I decided that I'm gonna use a second microcontroller that I'm gonna connect to the ESP32 using UART.",
+      "development": "I started by testing the ESP 32 and the screen. At first, it didn’t properly work, but I realize I had to modify the arduino library that I used. After that, I tried the Arduino UNO, and concluded that everything that is important will go into ESP32, every sensors/other LCD into the UNO. Then, i connected them with UART.",
+      "problems": "the ESP32 didn’t have enough pins for every component to work properly. Therefore, I had to find a solution. I decided that I'm gonna use a second microcontroller(Arduino UNO) which will be connected to ESP32 using UART",
       "future": "I would like to make the device compatible with the inventions I already have like the miniature REM, and other future inventions I’ll build"
     }
   },
