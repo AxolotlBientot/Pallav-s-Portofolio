@@ -19,7 +19,14 @@ window.PROJECTS = [
     "collaborators": [],
     "links": [],
     "images": [
-      "assets/projects/miniature-rem/1vrxrs8.jpg"
+      "assets/projects/miniature-rem/1vrxrs8.jpg",
+      "assets/projects/miniature-rem/qrwxz1.jpg",
+      "assets/projects/miniature-rem/1rhn98m.jpg",
+      "assets/projects/miniature-rem/jl6kge.jpg",
+      "assets/projects/miniature-rem/1fybm2f.jpg",
+      "assets/projects/miniature-rem/3g8e53.jpg",
+      "assets/projects/miniature-rem/1o4qj8g.jpg",
+      "assets/projects/miniature-rem/1jegnbe.jpg"
     ],
     "sections": {
       "overview": "This project is about building Montreal's light rail system, the REM, but a bit smaller and also with wheels that I can control with my phones. This miniature train can drive around and also do a lot of sounds that are actually on the real REM. It was mostly for fun and also to discover electronics like SD card sound, and also to learn how to use the ESP32 with the Wi-Fi system.",
@@ -30,8 +37,8 @@ window.PROJECTS = [
       "calculations": "X",
       "components": "ESP32 with WiFi,motor driver, motors, YX5300 MP3 module, jumper wires, Micro SD card, arduino IDE, Speaker, Enclosure, LED, rechargable 9V battery, power supply module",
       "development": "Right now, the motor works fine. All of the sounds that I wanted play carefully, and the ESP32 and the Wi-Fi work perfectly. On PC, it's a bit slow.",
-      "testing": "I started by making each individual piece of this project work. I started with the audio, which worked fine. Then I did the motors, which, after a few debugging sessions, worked. After that, I went to Gare Centrale to get the enclosure, and then I started assembling. There were some bugs, but I managed to fix everything.\n\nThe website which I used and the code had many versions, so I had to improve it over time. Also, at first, the website was ugly, so I fixed it to make it a bit prettier.",
-      "problems": "At first, the motors didn't work with the motor driver, but then I figured out it's because I messed up the pins, like I didn't use the pin correctly. After that, I don't know why, but the first 9 sounds weren't working, and the order was weird. I just started the sounds from 0010 instead of 0001, because how the module works is that the sound had to be from 000x to 9999. After that, sometimes the wires were a bit loose, so it didn't want it to work, especially the motors. I had to fix them and solder them. I had issues with fitting everything into the enclosure, and the switch was inside the enclosure. I had to semi-close the enclosure so that the motors can get out, and we can turn on-off the switch, and charge the REM.",
+      "testing": "I started by making each individual piece of this project work. I started with the audio, which worked fine. Then I did the motors, which, after a few debugging sessions, worked. After that, I went to Gare Centrale to get the enclosure, and then I started assembling. There were some bugs, but I managed to fix everything.\n\nThe website which I used and the code had many versions, so I had to improve it over time. Also, at first, the website was ugly, so I fixed it to make it a bit prettier. I made more tests, add the LED, and fit everything into the enclosure, and closed it.",
+      "problems": "At first, the motors didn't work with the motor driver, but then I figured out it's because I messed up the pins, like I didn't use the pin correctly. After that, I don't know why, but the first 9 sounds weren't working, and the order was weird. I just started the sounds from 0010 instead of 0001, because how the module works is that the sound had to be from 000x to 9999. After that, sometimes the wires were a bit loose, so it didn't want it to work, especially the motors. I had to fix them and solder them. I had issues with fitting everything into the enclosure, and the switch was inside the enclosure. I had to semi-close the enclosure so that the motors can get out, and we can turn on-off the switch, and charge the REM. Also, the torque of the motor seemed to be too low to put the wheels, and for them to rotate. By its own, it does rotate.",
       "results": "The REM is able to function. The motors work fine. Sometimes, it slows down, but it works. Also, I can make every audio that I put play using my phone, and there's also a little LED which I can activate or deactivate depending on what I want. I learned how to use an ESP32 and how to work with circuits. And I managed to use my phone, which I'm very happy about.",
       "future": "For future improvement, I want to make the wheels rotate so it doesn't always go straight. Then I want to try to use a screen to display stuff like an A1- Brossard, for example. Also, I want to make it move on its own one day. Also, I want to make the LED activate automatically using a photoresistor. I also wanna add a door system where doors closes, and opens when pressing on the door buttons. I would also love to add an LCD display that displays the terminus",
       "gallery": "192.168.4.1"
@@ -66,9 +73,9 @@ window.PROJECTS = [
       "research": "it’s an easy and straightforward a project to do. The main issue would be fitting everything inside the box and being able to cut openings for my components. The fact that the micro controller is inside the screen makes it easier and more compact and the screen is tactile so I don’t have to add some touch sensors or buttons.",
       "calculations": "X",
       "components": "ESP32-32E with s 2.8in LCD screen. 9V rechargeable battery, joystick, small LCD screen, physical buttons, Micro SD card, NFC reader, speaker, enclosure, extra microcontroller, breadboard power source",
-      "development": "I started by testing the ESP 32 and the screen. At first, it didn’t properly work, but I realize I had to modify the arduino library that I used. After that, I tried the Arduino UNO, and concluded that everything that is important will go into ESP32, every sensors/other LCD into the UNO. Then, i connected them with UART. Showing STM, and REM using API.",
-      "testing": "UART connection works between the 2 microcontrollers. STM, and REM API are showing closest stops, REM stations, time, bus lines. from specific coordinate.",
-      "problems": "the ESP32 didn’t have enough pins for every component to work properly. Therefore, I had to find a solution. I decided that I'm gonna use a second microcontroller(Arduino UNO) which will be connected to ESP32 using UART.",
+      "development": "I started by testing the ESP 32 and the screen. At first, it didn’t properly work, but I realize I had to modify the arduino library that I used. After that, I tried the Arduino UNO, and concluded that everything that is important will go into ESP32, every sensors/other LCD into the UNO. Then, i connected them with UART. Created a server to host the informations using Python, and transfer the informations to ESP32",
+      "testing": "Tested UART Connection. Connection successful.  Test of API: successful. Server.py, website, and display of bus infos on CYD: sucessful.",
+      "problems": "the ESP32 didn’t have enough pins for every component to work properly. Therefore, I had to find a solution. I decided that I'm gonna use a second microcontroller(Arduino UNO) which will be connected to ESP32 using UART. I made an error in the server.py, which didn’t make it work. Therefore, I read the code for 30 minutes before seeing the problem.",
       "future": "I would like to make the device compatible with the inventions I already have like the miniature REM, and other future inventions I’ll build"
     }
   },
