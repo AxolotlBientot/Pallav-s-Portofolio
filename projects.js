@@ -127,6 +127,8 @@ window.PROJECTS = [
       "requirements": "I want this project to have an iris door. Why? Because I think it's cool and it can really help me want to use it more because one of the main objective is that I need to make sure i want to use it. Also, it has to have a compartment the size of my phone, but the machine itself can be a bit larger but not too big.",
       "concepts": "In my initial concept, I want it to be round and I'm gonna have an iris door which is gonna be opened with a button. Also, I want to have an LCD that displays the time. And a light so I can see, for example, if I have to check something during the night. I also thought that I want to have an elevator so I can bring my phone up to me. And when it's locked up inside the machine, it goes down. Also, I got an idea. Since I know I would want to cheat to get my phone, I wanna make escape accessible, But extremely annoying so that I tell myself that it's not worth it.",
       "research": "For this project, I had to learn how to build an iris door because I never really researched it. And after a bit of research, I noticed it's not that hard Also, I figured out that I need a big servo motor because an iris door can have a high torque Which can make the system block.",
+      "calculations": "X",
+      "components": "Arduino UNO, servo motor, stepper motor, 3d printed Enclosure, 3.3V battery, battery charging device.",
       "future": "in future versions, I would like to add a fingerprint sensor to make sure I’m the only one who has access to my phone. also, I would like to make it move around. also, I would like to have a sensor that will detect that my phone is in here, and include it with the multi-machine."
     }
   }
